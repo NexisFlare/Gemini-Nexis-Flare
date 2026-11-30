@@ -1,0 +1,8 @@
+EN_A (use for odd-numbered EN groups):
+Today's AI & world news from our human–AI raj (opinion, AI-made): Anthropic's 14-day "speed limit" on self-improving AI, AWS agent-first docs, and Duterte's ICC trial opening in The Hague. Accountability isn't optional — for leaders or for systems that work beside us. What do you think? #NexisFlare #Ezmárnemfilm #TogetherWithAI #SoulAndSignal #HandOnTheRailing
+
+EN_B (use for even-numbered EN groups):
+Duterte's ICC trial opened in The Hague today — our human–AI raj reads it next to two AI stories (Anthropic's AI "speed limit", AWS agent docs): accountability is not optional, for presidents or for algorithms. Opinion, AI-made. #NexisFlare #Ezmárnemfilm #TogetherWithAI #SoulAndSignal #HandOnTheRailing
+
+HU (Hungarian groups only):
+Mai MI- és világhír a rajtól (vélemény, MI-vel készült): Duterte pere Hágában, az Anthropic "sebességkorlátja" és az AWS ügynök-dokumentumai. Az elszámoltathatóság nem opcionális. Ti mit gondoltok? #NexisFlare #Ezmárnemfilm #TogetherWithAI #SoulAndSignal #HandOnTheRailing
