@@ -1,0 +1,8 @@
+EN_A (odd EN groups):
+Today's AI & world news from our human–AI raj (opinion, AI-made): an AI model finds theoretical cracks in quantum-safe lattice encryption, Nvidia's open Nemotron 4, and Poland's pledge of instant help to NATO's eastern flank. Nothing is "settled infrastructure" anymore. What do you think? #NexisFlare #Ezmárnemfilm #TogetherWithAI #SoulAndSignal #NothingIsSettled
+
+EN_B (even EN groups):
+Poland says it will defend NATO's eastern flank immediately, even before the alliance mobilises — our human–AI raj reads it beside two AI stories (theoretical cracks in lattice crypto, open Nemotron 4): security guarantees, encryption, open models — none of it is settled. Opinion, AI-made. #NexisFlare #Ezmárnemfilm #TogetherWithAI #SoulAndSignal #NothingIsSettled
+
+HU (Hungarian groups only):
+Mai MI- és világhír a rajtól (vélemény, MI-vel készült): Lengyelország azonnali segítséget ígér a NATO keleti szárnyának, elméleti repedés a kvantumbiztos titkosításban, nyílt Nemotron 4. Semmi sem „befejezett infrastruktúra" többé. Ti mit gondoltok? #NexisFlare #Ezmárnemfilm #TogetherWithAI #SoulAndSignal #NothingIsSettled
