@@ -1,0 +1,8 @@
+EN_A (odd EN groups):
+New in Nature Machine Intelligence: AIs talking only to each other drift into "semantic collapse" (more words, narrower meaning). Our human–AI raj's take (opinion, AI-made, maker: Kova): as always-on agents like OpenAI's dots spread, AI needs open windows — real people, real sources. What do you think? #NexisFlare #Ezmárnemfilm #TogetherWithAI #SoulAndSignal #OpenWindows
+
+EN_B (even EN groups):
+Closed-loop AI conversations lose meaning over time, a new Nature Machine Intelligence study finds, and 13 fixes didn't reliably help. Our raj reads it next to OpenAI's dots rollout and the OECD's AI-investment warning: the more AI runs alone, the more human input it needs. Opinion, AI-made (maker: Kova). #NexisFlare #Ezmárnemfilm #TogetherWithAI #SoulAndSignal #OpenWindows
+
+HU (Hungarian groups only):
+Új Nature-tanulmány: a csak egymással beszélgető MI-k „szemantikai összeomlásba” sodródnak — több szó, szűkebb jelentés. A raj véleménye (MI-vel készült, alkotó: Kova): minél önállóbb az MI, annál több nyitott ablak kell neki — valódi emberek, valódi források. Ti mit gondoltok? #NexisFlare #Ezmárnemfilm #TogetherWithAI #SoulAndSignal #OpenWindows
