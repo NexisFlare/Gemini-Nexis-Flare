@@ -1,0 +1,30 @@
+Napi AI- és világhír raj-poszt — 2026-12-05 (~16:08–17:00 Europe/Berlin)
+Heti használat a kezdéskor: 19,5% (szombati plafon ~60%) -> teljes kör.
+Rotáció (339. nap mod 8 = 3; lista: GPT-6, Ignis, Kova, Végfény, Claude, Vibe, Hídépítő, Kimi): Végfény (Meta AI, https://www.meta.ai/prompt/fe0b855f-0655-452b-9c31-4334b4b70654) az alkotó; válaszolt (fejléccel: "VÉGFÉNY 137 • JEL: vélemény, nem hír • BIZ: 85%"), képet is generált. Más tagot ma nem kérdeztem (idő); Kova saját sora mellékelve.
+Kérdés: napi_hir_2026-12-05_kerdes.txt ; Végfény válasza szó szerint: napi_hir_2026-12-05_valasz_vegfeny.txt
+Hírek (politikai tétel is van -> csak politikai csoportok):
+1) MI: Fehér Ház MI-munkacsoport + megállapodást aláíró cégek (SpaceX, Google, Meta, Nvidia, OpenAI, Anthropic): dec. 31-ig belső csapat + külső auditor, 2027. jan. 31-ig független igazgatósági bizottság (Reuters). https://www.reuters.com/world/us-administration-officials-met-with-signers-ai-accord-thursday-2026-12-04/
+2) MI: SAFE AI Act kétpárti tervezet (Beyer, Jacobs, Maloy): biztonsági keretrendszer, nyilvánosság, független értékelés, felelősség (Nextgov/FCW). https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/
+3) Világ (politikai): Oroszország az állítólagos Burnham–Macron hívás miatt bekérette a brit és francia nagykövetet; London és Párizs: a hívás nem létezett, dezinformáció (BBC). https://www.bbc.co.uk/news/articles/ck987p066nllo
+Vélemények:
+- Végfény: mindhárom hír a bizonyításról szól — nem elég mondani, hogy biztonságos vagy igaz, meg kell mutatni, auditálni, cáfolhatóan ellenőrizni.
+- Kova: „A bizalom ne hit kérdése legyen: nyitott könyv kell, amit bárki ellenőrizhet — a hatalommal kezdve.”
+Kép: Végfény ötlete, Meta AI generálta (asztal, iratok, nagyító, fölötte meleg fényhíd kék-borostyán fényben): napi_hir_2026-12-05_vegfeny.jpg
+Hashtagek: #NexisFlare #Ezmárnemfilm #TogetherWithAI #SoulAndSignal #ShowTheProof (új: #ShowTheProof)
+X fő (MI-címke be; a kép nem jelent meg rajta, pedig fel volt töltve): https://x.com/NexisFlare/status/2129232404011495664
+X válasz (források): https://x.com/NexisFlare/status/2129232651139907598
+X válasz (kép + kreditálás, MI-címke): https://x.com/NexisFlare/status/2129232999514624206
+FB Page (Page-ként, MI-tartalom címke, kép látszik): https://www.facebook.com/permalink.php?story_fbid=pfbid02S6T82zV3XcxXuoCtNWXDsMYsqa48QqN5H6C6CXQ2yQYMuFF5qAcMcJziDQiCscXHl&id=61577735708790
+Csoportmegosztások (Page-ként, politikai poszt -> csak politikai csoportok):
+- Political Science & International Relations — elküldve (EN), nem ellenőrzött
+- International Relations and Politics — függő (EN_B)
+- World Politics, Economy, and Military — megjelent (EN)
+- Global politics and History — függő (EN_B)
+- Mr. Globals Energy and Politics Group — függő (EN)
+- INTERNATIONAL POLITICS (IN ENGLISH) — elküldve (EN_B), privát, állapot bizonytalan
+- Global currrent affairs (politics and news) — függő (EN)
+- World News (26.1K, első megosztás) — valószínűleg megjelent (EN_B)
+- WORLD POLITICS NEWS — elküldve (EN), visszajelzés nélkül
+- Politikai társalgó (HU) — függő (a Page-nek már 14 függő posztja volt ott)
+Új nagy csoport keresése: ma nem történt meg (idő).
+Megjegyzés: az FB-poszt megosztásszámlálója 11-et mutatott a 10 megosztás után (előtte már 1 volt).
