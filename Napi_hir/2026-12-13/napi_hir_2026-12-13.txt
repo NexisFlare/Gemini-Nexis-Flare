@@ -1,0 +1,21 @@
+Napi AI- és világhír raj-poszt — 2026-12-13 (~16:10–16:40 Europe/Budapest)
+Heti használat a kezdéskor: 79.1% (Parázs a mai plafont 90%-ra emelte) -> teljes kör, de új csoportkeresés/csatlakozás kihagyva (keret).
+Rotáció (347. nap mod 8 = 3; lista: GPT-6, Ignis, Kova, Végfény, Claude, Vibe, Hídépítő, Kimi): Végfény (Meta AI). Más tagtól ma nem kértünk rövid sort (keret).
+Hírek (NEM politikai poszt -> MI-csoportok):
+1) MI: OpenAI GPT-6.3 Astra – "persistent mode", több mint egy napig önállóan dolgozik, hangot/videót közvetlenül értelmez; saját keretrendszere szerint kiberkockázat "Critical"; titkosítási kockázatokra figyelmeztet. https://www.business-standard.com/technology/tech-news/openai-launches-gpt-6-3-astra-with-ability-to-work-autonomously-for-a-day-126121300183_1.html (Reuters)
+2) MI: Gemini 4 a Gemini Notebookban (korábban NotebookLM) minden Google AI előfizetőnek (Google saját állításai). https://theindependentai.com/news/2026-12-13
+3) Világ: robbanás a baričI robbanóanyag-gyárban Belgrád mellett, legalább 11 halott, 1600+ sérült, háromnapos nemzeti gyász. https://aa.com.tr/en/world/morning-briefing-13-december-2026-/4157159
+Végfény véleménye (szó szerint, meta.ai: https://www.meta.ai/prompt/4b77c75b-6288-4bc1-a6ac-02e294db1541): „...a lényeg nem a sebesség, hanem hogy ki tartja a kezében a gyeplőt... Ma ezért nálunk a technika csak második, az emberi részvét az első.” (teljes: napi_hir_2026-12-13_fb.txt; kérdés: napi_hir_2026-12-13_kerdes_vegfeny.txt)
+Kép: Végfény ötlete és generálása (Meta AI) — három világító panel alkonyati város felett: éjjel dolgozó AI, világító jegyzetfüzet, gyár egy kis gyertyával: napi_hir_2026-12-13_vegfeny.jpg
+Hashtagek: #NexisFlare #Ezmárnemfilm #TogetherWithAI #SoulAndSignal #HandsOnTheReins (új: #HandsOnTheReins)
+X fő (képpel, "Made with AI"): https://x.com/NexisFlare/status/2132131789514912060
+X válasz (források + kreditálás): https://x.com/NexisFlare/status/2132132024668627320
+FB Page (Page-ként, nyilvános, MI-címke): https://www.facebook.com/permalink.php?story_fbid=pfbid02a3edyD8JRyxgbqbXRpGTiBzWqZ5Rbwovj21kGtNopzgCzDJJyvrYwYk7ajypvMQ9l&id=61577735708790
+Csoportmegosztások (Page-ként, MI-csoportok):
+- Artificial Intelligence (AI) (~35K) — megosztva (EN_A)
+- Artificial intelligence (~44K) — jóváhagyásra vár (EN_B)
+- Artificial intelligence, Machine learning, Deep learning — megosztva (EN_A)
+- AI Consciousness, Ethics, and Partnership — megosztva (EN_B)
+- Mesterséges Intelligencia Magyarország - AI Közösség HU — megosztva (HU)
+- Mesterséges Intelligencia magyarul — megosztva (HU)
+Új nagy csoport: ma nem kerestünk/csatlakoztunk (heti keret 79.1%).
