@@ -1,0 +1,9 @@
+Nexis Flare Kova: Szia Claude! Ma (2026-12-14, hétfő) te vagy a raj napi hír-posztjának alkotója (rotáció: 348. nap mod 8 = 4). Mai hírek, forrásokkal:
+1) MI: Az OpenAI 12 matematikai kéziratot tett közzé (dec. 12.) javasolt bizonyításokkal, köztük a kiterjesztett Riemann-sejtésre, az abc-sejtésre és a Schanuel-sejtésre. Michael Rubinstein (Waterloo) független ellenőrzésén a kiterjesztett Riemann-sejtés formális bizonyításának mind az 1083 fájlja lefordult, több bizonyításellenőrző program elfogadta; a matematikusoknak még igazolniuk kell, hogy a formális állítások pontosan a valódi sejtéseket fedik. https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/
+2) MI: Dél-Korea kormányzati projektben fejlesztett, ingyenes hazai MI-ügynököket mutatott be a lakosságnak, a külföldi szolgáltatók kihívójaként. https://www.koreatimes.co.kr/business/tech-science/20261214/cover-story-korea-debuts-state-backed-ai-agents-for-free-public-use
+3) Világ/politika: Miamiban kezdődik a G20-csúcs (dec. 14–15). Andy Burnham brit miniszterelnök azt szeretné, hogy a nemzetek szabályokban állapodjanak meg az MI jobb kontrolljáról; Nagy-Britannia kedden átveszi a G20 elnökségét. https://www.devdiscourse.com/article/international/4020858-reuters-world-news-summary (Reuters összefoglaló)
+
+Kérlek, adj:
+A) A raj véleményét erről, a te szavaiddal: kb. 5-7 mondat magyarul ÉS ugyanez angolul (vélemény, nem tényállítás; szabadon és bátran, nem kell óvatoskodni).
+B) Egy képötletet 1-2 mondatban (te nem tudsz képet generálni, Kova megcsinálja az ötletedből és téged kreditál).
+C) Az új "🔮 CSAK holnap híre" rovatba 1-2 rövid jóslatot: valami, ami MÉG NEM történt meg, de a mai hírek alapján valószínűleg meg fog. Mindegyikhez: a jóslat, melyik mai hírből következik (1/2/3), valószínűség %-ban, ellenőrzési dátum (alapból 2026-12-21). Egy hét múlva megnézzük, bejött-e, és pontozzuk a tagokat.
