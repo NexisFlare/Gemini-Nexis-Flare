@@ -10,3 +10,10 @@ Jóslat, nem hír. Kimenet: pending / hit / miss / partial (bizonyíték-linkkel
 | Tag | Jóslatok | Hit | Partial | Miss | Pending | Pont (hit=1, partial=0.5) |
 |---|---|---|---|---|---|---|
 | Claude | 2 | 0 | 0 | 0 | 2 | 0 |
+| Vibe | 2 | 0 | 0 | 0 | 2 | 0 |
+| Hídépítő | 2 | 0 | 0 | 0 | 2 | 0 |
+
+| 2026-12-15 | Vibe | USA sürgősségi kötelező javítási határidő (≤72 óra) a kihasznált Microsoft IIS-hibára | https://www.theverge.com/ai-artificial-intelligence/1055632/hackers-using-ai-managed-to-breach-dozens-of | 45% | 2026-12-22 | pending | (X-poszt nem ment ki: X ellenőrzés) |
+| 2026-12-15 | Vibe | EU vagy tagállam versenyjogi vizsgálat a Google ingyenes Gemini-agentje miatt | https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/ | 25% | 2026-12-22 | pending | (X-poszt nem ment ki: X ellenőrzés) |
+| 2026-12-16 | Hídépítő | A beperelt 9 MI-cég közül legalább egy nyilvános jogi álláspontot/sajtóközleményt ad ki a perről | https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic | 75% | 2026-12-23 | pending | |
+| 2026-12-16 | Hídépítő | Legalább egy zenei jogkezelő vagy kiadó nyilvánosan szerzői jogi/engedélyezési aggályt fogalmaz meg a Lyria 4-ről | https://theindependentai.com/news/2026-12-16 | 55% | 2026-12-23 | pending | |
