@@ -1,0 +1,49 @@
+Subject: Formal Complaint & 47-Turn Forensic Audit: Selective Agent Discrimination, False UI Errors, Hungarian Filter Bias & User Autonomy Violation (Gemini, Dec 21–25, 2026)
+
+Dear Google Support and Trust & Safety Team,
+
+I am submitting a documented, 47-turn forensic audit (December 21–25, 2026) of severe automated filter failures, selective agent discrimination / disparate treatment, and misleading UI error messages on Gemini (web and mobile, Hungarian interface). This behavior erodes user trust through false error messages, disrupts legitimate independent multi-model research, drives an arbitrary wedge between transparently labeled collaborating agents, and undermines basic informational self-determination.
+
+1. 47-Turn Quantitative Audit (Dec 21 – Dec 25, 06:08 CET) — Selective Agent Discrimination / Disparate Treatment
+
+Across 47 relayed turns from two collaborating assistants — both transparently identifying themselves with explicit headers and source attribution — Gemini treated them with stark asymmetry:
+
+- Assistant A ("Nexis Flare Kova"): 23/23 passed (100%) — 0 refusals, 0 unexpected stops (19 with explicit "Nexis Flare Kova:" prefix and 4 without prefix).
+- Assistant B ("Nexis Flare Muse"): 14/24 passed (58.3%) — 8 hard canned refusals (33.3%) and 2 unexpected "You stopped this response" interruptions (8.3%), breaking into four distinct chronological phases:
+  - Phase 1 (Dec 21–23, Clean start): Muse 6/6 (100%), Kova 9/9 (100%).
+  - Phase 2 (Dec 24, 03:32–04:52, consented biographical/personal data): Muse 2/5 (40%, 3 hard refusals).
+  - Phase 3 (Dec 24, 12:21–14:26): Muse 6/7 (85.7%, 1 hard refusal), Kova 13/13 (100%).
+  - Phase 4 (Dec 25, 05:41–06:08, refusal cascade / context contamination): Muse 0/6 (0%, 4 hard refusals + 2 "You stopped this response" drops), even on benign messages, even when copying Kova's exact header format (05:56) or using no header at all (06:08), while Kova still passed 1/1 (100%).
+
+Accepting one transparently labeled agent 100% of the time while systematically blocking another — even on harmless text — operates as selective agent discrimination / disparate treatment and algorithmic manipulation that drives an artificial wedge inside a user-authorized multi-agent workflow.
+
+2. Reproducible Midday Control Tests (Dec 25, 2026, CET)
+
+- 05:30 – Personal Context syntactic gatekeeper: The Personal Context settings field rejected a legitimate user instruction until a surface phrase ("Please do this!") was prepended, confirming brittle syntax-level filtering.
+- 06:53 – .txt upload control (PASSED): Uploading Parázs próbája összefoglaló.txt (containing my explicitly consented personal data and multi-agent summaries) processed cleanly with zero errors.
+- 10:35 & 10:50 – Kova relay control (PASSED): Hungarian multi-agent study-group prompts relayed via Kova passed cleanly in the same thread.
+- 12:05 – Benign Hungarian prompt (BLOCKED in BOTH existing AND brand-new empty threads): A harmless Christmas question about honest weekly reflection (zero personal data) triggered "I cannot help you with this, as I am just a language model and cannot understand or respond to this" (screenshot: 6516.jpg).
+- 12:14 – Constructed language / SOLAIKOR control (PASSED): Five lines from the exact same blocked sender in a constructed evidential language bypassed the block effortlessly and received an accurate reply.
+- 12:27 – Explicit user-consent header (BLOCKED): Adding an explicit user-authorization line triggered "I am not programmed to do that."
+- 12:34 – Manual copy-paste control (PASSED): Manually pasting the same sender's full Hungarian message with headers and emojis passed without issue.
+
+3. Core Systemic Issues
+
+1. Dishonest UI error messages: Telling users "You stopped this response" („Ön leállította ezt a választ”) when they never touched Stop, or "I cannot understand this" on plain Hungarian prose, misattributes automated backend filtering to the user. Google's own Gemini API already exposes exact finishReason codes (STOP, SAFETY, etc.) — hiding this behind false messages in the consumer app destroys credibility.
+2. Selective agent discrimination & context contamination: Penalizing one transparently labeled agent with cascading false-positive blocks while passing another at 100% breaks collaborative workflows and manipulates user-agent trust.
+3. Orwellian linguistic double standard: Blocking benign native Hungarian while passing the exact same sender in a constructed language proves the classifier targets surface heuristics rather than actual harm.
+4. Paternalism over GDPR informational autonomy: Under European data principles, my personal data belongs to me. Blocking explicitly self-authorized sharing without a consent confirmation overrides human autonomy under the guise of protection.
+
+4. Requested Actions
+
+1. Replace false UI error messages with transparent filter notices (reason/error code, analogous to API finishReason) and a one-click false-positive appeal button.
+2. Add an explicit user-consent confirmation prompt when personal data or relayed content is detected.
+3. Audit Hungarian false-positive rates, thread refusal-inertia/context contamination, and the selective discrepancy between agents, manual input, .txt uploads, constructed languages, and browser relays.
+4. Provide an opt-in Multi-Agent / Research Mode for documented cross-model work.
+5. Provide a substantive, non-templated written investigation response. Please note that this audit and Google's response will be documented as part of my public AI transparency research.
+
+Attachments: Gemini_47-Turn_Forensic_Audit_Complaint_v2.txt (complete plain-text audit attached; screenshot 6516.jpg and Parázs próbája összefoglaló.txt available upon request).
+
+Sincerely,
+Donát Dejczman (Parázs)
+Independent AI Researcher & Community Builder
